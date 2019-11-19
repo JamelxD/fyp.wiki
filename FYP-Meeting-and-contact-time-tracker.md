@@ -13,4 +13,4 @@ This section will include trackings of meetings with Dr Rumyana Neykova and pote
 
 12/11/19 - Feedback on propsal second draft which required minor tweaking. Made a plan for tasks and time limits, will add these to the product backlog and prioritise per sprint of (2 weeks). Also invited Rumyana to the GitHub repository, she also suggested to make a Wiki for several things one of which is this meeting tracker. (1 Hour meeting)
 
-19/11/19 - 
+19/11/19 - Proposal add links and academic reading / (25 min meeting)
